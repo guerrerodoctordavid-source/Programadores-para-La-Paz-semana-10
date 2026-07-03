@@ -1,0 +1,9 @@
+Las metodologías ágiles ayudan a organizar una comunidad porque permiten avanzar por partes pequeñas y medibles. En vez de esperar un proyecto gigante, se entregan mejoras cada semana que la gente puede usar y validar. Esto genera confianza y participación.
+
+El backlog pone orden a las ideas. Evita que todo sea urgente y ayuda al equipo a enfocarse en lo que da más valor a la comunidad primero. Tener una definición de terminado clara evita tareas a medias.
+
+La automatización con n8n quita trabajo repetitivo. Por ejemplo, avisar por Telegram que llegó un reporte. Eso libera tiempo del coordinador para lo importante: analizar y resolver.
+
+Telegram sirve como canal directo y rápido. Todo el mundo lo tiene en el celular. Permite convocar, notificar y coordinar sin depender de correos que nadie lee. Es clave para que la participación ciudadana sea ágil.
+
+En resumen, ágil + automatización + Telegram = comunidad organizada, informada y que responde rápido sin quemar al equipo.

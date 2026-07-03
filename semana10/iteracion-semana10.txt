@@ -1,0 +1,12 @@
+¿Qué 2 tareas del backlog haría primero?
+1. Registrar una incidencia anónima.
+2. Recibir notificación en Telegram de nuevo reporte.
+
+¿Por qué son las más importantes?
+Porque sin la capacidad de registrar reportes no hay datos. Y sin la notificación, el equipo no se entera rápido para actuar. Son la base del flujo.
+
+Definición de Terminado - DoD:
+Una tarea está terminada cuando cumple estos 3 criterios:
+1. Funciona: Cumple lo que pide la historia de usuario sin errores.
+2. Fue probada: Se validó manualmente que hace lo que debe hacer.
+3. Quedó registrada en Git: El código está en el repositorio con un commit descriptivo.

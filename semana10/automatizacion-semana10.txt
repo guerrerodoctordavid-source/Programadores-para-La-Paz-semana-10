@@ -1,0 +1,19 @@
+DISEÑO DE AUTOMATIZACIÓN CON N8N + TELEGRAM
+
+¿Qué evento activa el flujo?
+Un webhook recibe datos cuando un ciudadano envía el formulario de "nuevo reporte" desde una página web.
+
+¿Qué mensaje se enviaría a Telegram?
+"🔔 Nuevo reporte ciudadano registrado. 
+ID: #1234
+Tipo: Hueco en vía
+Barrio: Kennedy
+Revisar en el panel para asignar responsable."
+
+¿Qué información NO debería enviarse por seguridad?
+1. Nombres completos del ciudadano
+2. Documento de identidad
+3. Dirección exacta de residencia del reportante
+4. Números de teléfono personales
+5. Fotos con rostros o placas de vehículos
+6. Tokens, claves de API o credenciales
